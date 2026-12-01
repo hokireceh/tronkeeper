@@ -1,6 +1,6 @@
 # TronKeeper - Auto Claim Bot
 
-🔗 **Register**: [TronKeeper](https://t.me/TronKeeperBot/app?startapp=1170158500)
+🔗 **Register**: [TronKeeper](#)
 
 ## 📢 Telegram Group
 
